@@ -1,11 +1,105 @@
-@import 'tailwindcss';
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
 
-@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
-@source '../../storage/framework/views/*.php';
-@source '../**/*.blade.php';
-@source '../**/*.js';
+/* Dark mode */
+@layer base {
+    body.dark {
+        @apply text-gray-100 bg-gray-900;
+    }
+}
 
-@theme {
-    --font-sans: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
-        'Segoe UI Symbol', 'Noto Color Emoji';
+/* Base Badge */
+.btn {
+    @apply inline-flex items-center gap-2 px-4 py-2 text-sm font-medium transition rounded-md;
+}
+
+.badge {
+    @apply inline-flex items-center px-2.5 py-0.5 text-xs font-semibold rounded-md border;
+}
+
+.link {
+    @apply px-3 py-1 text-sm border rounded-md;
+}
+
+
+/* Status Variants */
+.btn-success {
+    @apply text-green-700 bg-green-100 hover:bg-green-200;
+}
+.btn-danger {
+    @apply text-red-700 bg-red-100 hover:bg-red-200;
+}
+.btn-warning {
+    @apply text-yellow-700 bg-yellow-100 hover:bg-yellow-200;
+}
+.btn-primary {
+    @apply text-blue-700 bg-blue-100 hover:bg-blue-200;
+}
+.btn-secondary {
+    @apply text-gray-700 bg-gray-100 hover:bg-gray-200;
+}
+
+
+.badge-success {
+    @apply text-green-700 bg-green-100 border-green-600;
+}
+
+.badge-secondary {
+    @apply text-gray-700 bg-gray-100 border-gray-500;
+}
+
+.badge-primary {
+    @apply text-blue-700 bg-blue-100 border-blue-600;
+}
+
+.badge-warning {
+    @apply text-yellow-700 bg-yellow-100 border-yellow-600;
+}
+
+.badge-danger {
+    @apply text-red-700 bg-red-100 border-red-600;
+}
+
+/* Link Style */
+.link-black {
+    @apply text-gray-700 bg-white border-gray-300 hover:bg-gray-50;
+}
+.link-black-active {
+    @apply text-white bg-gray-800 border-gray-800;
+}
+
+.link-primary {
+    @apply text-blue-700 bg-white border-blue-600 hover:bg-blue-50;
+}
+.link-primary-active {
+    @apply badge-primary hover:cursor-pointer;
+}
+
+.link-success {
+    @apply text-green-700 bg-white border-green-600 hover:bg-green-50;
+}
+.link-success-active {
+    @apply badge-success hover:cursor-pointer;
+}
+
+.link-secondary {
+    @apply text-gray-700 border-gray-800 bg-gray-50 hover:bg-gray-100;
+}
+.link-secondary-active {
+    @apply text-gray-700 bg-gray-300 border-gray-800;
+}
+
+.link-danger {
+    @apply text-red-700 bg-white border-red-600 hover:bg-red-50;
+}
+.link-danger-active {
+    @apply badge-danger hover:cursor-pointer;
+}
+
+.link-warning {
+    @apply text-yellow-700 bg-white border-yellow-600 hover:bg-yellow-50;
+}
+.link-warning-active {
+    @apply badge-warning hover:cursor-pointer;
 }
