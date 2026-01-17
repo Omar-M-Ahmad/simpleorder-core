@@ -69,3 +69,79 @@ If you don’t need payments, this system is exactly what you want.
 ```bash
 git clone <repository-url>
 cd simpleorder
+```
+
+2. Install dependencies
+```bash
+composer install
+npm install && npm run build
+```
+
+3. Environment setup
+```bash
+cp .env.example .env
+php artisan key:generate
+```
+
+4. Configure database credentials in `.env`
+
+5. Run migrations and seeders
+```bash
+php artisan migrate --seed
+```
+
+6. Serve the application
+```bash
+php artisan serve
+```
+---
+
+## Admin Panel
+Access the admin dashboard at:
+
+```
+/admin
+```
+Default admin credentials are provided via database seeders.
+
+---
+
+## Demo Data
+
+The project includes demo data:
+
+- Sample categories
+- Sample products
+- Sample orders
+
+This allows immediate preview after installation.
+
+---
+
+## Scalability
+
+SimpleOrder is built to scale:
+
+- Add payment gateways later
+- Convert frontend to Vue or React
+- Multi-language support
+- Public API for mobile apps
+
+The core architecture does not need rewriting.
+
+---
+
+## License
+
+Single-use license.
+One license allows usage for one project only.
+Redistribution or resale of the source code is not allowed.
+
+---
+
+## Support
+
+Support includes installation help and bug fixes related to the original codebase.
+Customization is handled separately.
+
+---
